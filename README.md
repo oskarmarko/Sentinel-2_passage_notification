@@ -1,7 +1,12 @@
 # Sentinel-2 passage notification
 
 Checks the Copernicus Data Space every 15 minutes for new Sentinel-2 satellite
-images over Vojvodina, and posts a Slack message when new ones appear.
+images over Vojvodina, and posts a Slack message when new ones appear. Each
+message gives the cloud cover over Vojvodina and a preview of the passage
+(a mosaic of the public Copernicus quicklooks, saved in `images/`).
+
+A passage is announced once, about 45 minutes after its last tile is
+published, so the preview is complete.
 
 Runs automatically on GitHub Actions — no computer needs to stay on.
 
